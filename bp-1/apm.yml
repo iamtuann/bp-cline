@@ -1,0 +1,16 @@
+name: bp-1
+version: 1.0.0
+description: APM project for bp-example-local
+author: dung.tuan2
+dependencies:
+  apm: []
+  mcp:
+    - name: test-server2
+      registry: false
+      transport: stdio
+      command: npx
+      args:
+        - "-y"
+        - "@modelcontextprotocol/server-everything"
+includes: auto
+scripts: {}
